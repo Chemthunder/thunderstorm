@@ -109,11 +109,9 @@ public abstract class LodestoneCompass {
                     0x00
             );
 
-            pose.popPose();
-
-            String text = "waypoint";
-
             Font font = minecraft.font;
+
+            pose.popPose();
 
             pose.scale(0.02F, 0.02F, 0.02F);
 
@@ -121,12 +119,12 @@ public abstract class LodestoneCompass {
 
             pose.translate(0, -30, 0);
 
-            pose.translate(-(font.width(text) / 2F), 0, 0);
+            pose.translate(-(font.width(lastName) / 2F), 0, 0);
 
             node.submitText(
                     pose,
                     0, 0,
-                    Component.literal(text).getVisualOrderText(),
+                    Component.literal(lastName).getVisualOrderText(),
                     false,
                     Font.DisplayMode.NORMAL,
                     LightCoordsUtil.FULL_BRIGHT,
