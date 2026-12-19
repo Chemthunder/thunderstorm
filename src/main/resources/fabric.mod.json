@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "thunderstorm",
+	"version": "${version}",
+	"name": "Thunderstorm",
+	"description": "Storm: a sudden occurrence of something in large amounts",
+	"authors": [
+		"Chemthunder"
+	],
+	"license": "ARR",
+	"icon": "assets/thunderstorm/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "xyz.chemthunder.thunderstorm.core.Thunderstorm"
+		],
+		"client": [
+			"xyz.chemthunder.thunderstorm.core.ThunderstormClient"
+		],
+		"fabric-datagen": [
+			"xyz.chemthunder.thunderstorm.datagen.ThunderstormDataGenerator"
+		]
+	},
+	"mixins": [
+		"thunderstorm.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

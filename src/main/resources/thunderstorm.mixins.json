@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "xyz.chemthunder.thunderstorm.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LodestoneTrackerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "LevelRendererMixin"
+  ]
+}
