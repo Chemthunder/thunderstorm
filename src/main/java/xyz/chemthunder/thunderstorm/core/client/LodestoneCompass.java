@@ -59,12 +59,13 @@ public abstract class LodestoneCompass {
                         if (itemStack.getCustomName() != null) {
                             lastName = itemStack.getCustomName().getString();
                         }
+
+                        return;
                     }
                 }
-            } else {
-                if (scale > 0.0F) {
-                    scale -= 0.05F;
-                }
+            }
+            if (scale > 0.0F) {
+                scale -= 0.05F;
             }
         }
     }
